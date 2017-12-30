@@ -1,0 +1,2 @@
+加载过程：
+LogManager的static方法块加载配置文件。
